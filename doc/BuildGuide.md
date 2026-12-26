@@ -217,9 +217,7 @@
 <br/><br/><br/>
 
 ## ファームウェアの書き込み＆動作確認(USB)
-- GitHUBに公開している[ベースファームウェア（.uf2）](https://github.com/ShiniNet/LalaPad/tree/main/firmware)をダウンロードします。
-  
-![2025-03-16_12h55_31](https://github.com/user-attachments/assets/622aa44f-13e8-45d6-bbaf-bad7085e05db)
+- GitHubに公開している[最新リリースのベースファームウェア（lalapad-firmware.zip）](https://github.com/ShiniNet/zmk-config-LalaPad/releases/latest)をダウンロードし、ZIPファイルを解凍します。
 
 <br/>
 
@@ -227,7 +225,7 @@
 ![2025-03-08_11h57_30](https://github.com/user-attachments/assets/3b875866-41f1-4a10-88e1-2eb18f637fa2)
 <br/>
 
-- 正しく操作できていればPC側にマイコンのフォルダ(XIAO-SENSE)が表示されるので、先ほどダウンロードした.uf2ファイル（右側には"LalaPad_R.uf2"、左側には"LalaPad_L.uf2"のファイル）を１つずつコピーペーストします。
+- 正しく操作できていればPC側にマイコンのフォルダ(XIAO-SENSE)が表示されるので、先ほど解凍した.uf2ファイル（右側には"lalapad_right...uf2"、左側には"lalapad_left...uf2"のファイル）を１つずつコピーペーストします。
 - 左右ともファームウェアの書き込みを完了させます。
 
 ![2025-03-16_12h57_06](https://github.com/user-attachments/assets/8c909d74-64e4-4c26-9a1d-1cf012d9f9e9)

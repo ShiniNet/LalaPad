@@ -180,7 +180,7 @@ A1:　マイコンのリセットボタンを押して、デバイスと再接�
 
 A2:　PCとキーボード双方のペアリング情報を一旦削除（BLE_CLR_ALL）して、再度デバイスとペアリングしてみてください。
 
-A3:　それでも上手く行かない場合（上記が良く分からない場合）、[リセット用ファームウェア](https://github.com/ShiniNet/LalaPad/blob/main/firmware/FirmwearReset.uf2)を左右のキーボードに書き込み初期化したのち、もう一度ファームウェアを書き込んでみて再接続してみてください。
+A3:　それでも上手く行かない場合（上記が良く分からない場合）、[リセット用ファームウェア](https://github.com/ShiniNet/zmk-config-LalaPad/releases/latest)（`lalapad-firmware.zip` 内の `settings_reset...uf2`）を左右のキーボードに書き込み初期化したのち、もう一度ファームウェアを書き込んでみて再接続してみてください。
 
 A4:　それでも上手くいかない場合、別の無線機器（スマホなど）との接続を検証してキーボードの問題かどうかを切り分けしてみてください。
 
@@ -191,7 +191,7 @@ A1:　右手用キーボードの電源をONにしてから左手キーボード
 
 A2:　左右キーボードのペアリングに失敗している可能性があります。一度双方の電源を落とし、右手側⇒左手側の順番で電源をONにしてみてください。
 
-A3:　それでも上手く行かない場合、[リセット用ファームウェア](https://github.com/ShiniNet/LalaPad/blob/main/firmware/FirmwearReset.uf2)を左右のキーボードに書き込み初期化したのち、もう一度ファームウェアを書き込んでみて再接続してみてください。
+A3:　それでも上手く行かない場合、[リセット用ファームウェア](https://github.com/ShiniNet/zmk-config-LalaPad/releases/latest)（`lalapad-firmware.zip` 内の `settings_reset...uf2`）を左右のキーボードに書き込み初期化したのち、もう一度ファームウェアを書き込んでみて再接続してみてください。
 
 
 **Q: 無線接続が不安定です**  
